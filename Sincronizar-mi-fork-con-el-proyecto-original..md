@@ -16,7 +16,7 @@ Hasta ahora lo que hemos visto en github es simplemente crear un repositorio nue
 
 Lo que hace este comando es agregar una nueva etiqueta llamada `origin`, y esta etiqueta apunta a mi repositorio **remoto**, mi repositorio que se encuentra en el remoto en github. El nombre `origin` no es más que una convención para denotar el "origen", el lugar donde estará todo el código y los aportes de los demás. Se ocupa origin para no tener que escribir siempre la dirección del proyecto actual, que es una dirección larga y guarda relación con el nombre del proyecto que se le dió en github.
 
-Así hemos trabajado de manera individual: tengo mi código en mi computador, hago cambios, les doy commit a medida que avanzo, y cuando logro algo importante, le doy `git push origin master` para enviar mis cambios locales a github y que esto quede público. Simple y bonito: yo no más trabajo, yo no más publico, y san se acabó: todo bien.
+Así hemos trabajado de manera individual: tengo mi código en mi computador, hago cambios, les doy commit a medida que avanzo, y cuando logro algo importante, le doy `git push origin master` para enviar mis cambios locales a github y que esto quede público. Simple y bonito: solamente yo trabajo, solo yo publico y san se acabó: todo bien.
 
 Pero esta modalidad de trabajo no es muy cómoda de llevar en un proyecto colaborativo. Cuando yo hago el fork, mire como se ve:
 
